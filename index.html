@@ -1,0 +1,2222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio.inc</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Kashika Agarwal - AI Software Engineer & Web Developer creating innovative digital experiences with modern technologies">
+    <meta name="keywords" content="AI Engineer, Web Developer, Full Stack, React, Node.js, Portfolio">
+    <meta name="author" content="Kashika Agarwal">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Kashika Agarwal - AI Software Engineer & Web Developer">
+    <meta property="og:description" content="Turning ideas into sleek, responsive, and meaningful digital experiences">
+    <meta property="og:type" content="website">
+
+
+    <!-- Structured Data -->
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Kashika Agarwal",
+      "jobTitle": "AI Software Engineer & Web Developer",
+      "image": "https://www.image2url.com/r2/default/files/1776324349610-7c6c35f1-cc0f-40f9-9188-29390d4cb772.png",
+      "sameAs": [
+        "https://github.com/jindal29",
+        "https://www.linkedin.com/in/kashika-agarwal-232226325/"
+      ],
+      "knowsAbout": ["React", "Node.js", "AI", "Python", "MongoDB", "Web Development"]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Kashika's Portfolio",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://kashikaagarwal.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- Preload critical resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bungee+Shade&family=Monoton&family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&family=Saira+Stencil+One&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&family=Zen+Dots&display=swap"
+        rel="stylesheet">
+
+    <!-- Security: Content Security Policy -->
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval'; connect-src 'self' https://generativelanguage.googleapis.com; img-src 'self' https: data: blob:; font-src 'self' https: data:;">
+
+    <!-- Performance: Preload Critical Assets -->
+    <link rel="preload" as="image"
+        href="https://scrawny-maroon-wwjdpftgcz.edgeone.app/WhatsApp%20Image%202025-10-05%20at%2000.21.05_0bb32ab9.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+
+    <!-- External Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Three.js for 3D Elements -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VCV1KM9J6F"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-VCV1KM9J6F');
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Pro Enhancements -->
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+    <!-- Custom cursor disabled -->
+
+    <!-- Loading Screen -->
+    <!-- <div id="loadingScreen" class="loading-screen">
+        <div class="loader-container">
+            <div class="portfolio-logo interactive-card">
+                <span class="bouncing-text">
+                    <span lang="hi">Namaste</span>🙏🏻<br>Welcome To My Profile
+                </span>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <div class="loading-percentage" id="loadingPercentage">
+                ✨ If You Want To Know Me — Hold On, It's Coming. ✨
+            </div>
+            <button class="hero-btn btn-3d loading" disabled>
+                <i class="fas fa-spinner fa-spin"></i>&nbsp;Wait It’s Loading...
+            </button>
+
+        </div>
+    </div>  -->
+
+    <!-- Perfect Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-bg"></div>
+        <div class="gradients-container">
+            <div class="gradient gradient-1"></div>
+            <div class="gradient gradient-2"></div>
+            <div class="gradient gradient-3"></div>
+            <div class="gradient gradient-4"></div>
+            <div class="gradient gradient-5"></div>
+        </div>
+        <div class="particles" id="particles"></div>
+        <div class="falling-stars" id="fallingStars"></div>
+        <div class="spotlight spotlight-1"></div>
+        <div class="spotlight spotlight-2"></div>
+        <div class="spotlight spotlight-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator" id="scrollIndicator"></div>
+
+    <!-- Sticky     Navigation Dots -->
+    <div class="section-nav" id="sectionNav" role="navigation" aria-label="Section navigation">
+        <div class="section-dot active" data-section="home" data-label="Home" aria-label="Navigate to Home"
+            role="button" tabindex="0">
+        </div>
+        <div class="section-dot" data-section="about" data-label="About" aria-label="Navigate to About" role="button"
+            tabindex="0">
+        </div>
+        <div class="section-dot" data-section="tech-stack" data-label="Tech Stack" aria-label="Navigate to Tech Stack"
+            role="button" tabindex="0"></div>
+        <div class="section-dot" data-section="process" data-label="Process" aria-label="Navigate to Process"
+            role="button" tabindex="0">
+        </div>
+        <div class="section-dot" data-section="projects" data-label="Projects" aria-label="Navigate to Projects"
+            role="button" tabindex="0">
+        </div>
+        <div class="section-dot" data-section="opensource" data-label="Open Source" aria-label="Navigate to Open Source"
+            role="button" tabindex="0"></div>
+        <div class="section-dot" data-section="experience" data-label="Journey" aria-label="Navigate to Experience"
+            role="button" tabindex="0"></div>
+        <div class="section-dot" data-section="contact" data-label="Contact" aria-label="Navigate to Contact"
+            role="button" tabindex="0">
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Chat Widget -->
+    <button class="chat-widget" id="chatWidget" aria-label="Open chat widget">
+        <i class="fas fa-comments" aria-hidden="true"></i>
+    </button>
+
+    <!-- Voice Navigation Widget -->
+    <button class="voice-widget" id="voiceWidget" aria-label="Activate voice navigation">
+        <i class="fas fa-microphone" aria-hidden="true"></i>
+        <div class="voice-pulse-ring"></div>
+    </button>
+
+    <!-- Voice Listening Overlay -->
+    <div class="voice-overlay" id="voiceOverlay">
+        <div class="voice-content">
+            <!-- <div class="voice-waves">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div> -->
+            <!-- <p id="voiceStatus">Listening...</p>
+            <p class="voice-hint">Try saying "Go to Projects" or "Open Chat"</p> -->
+        </div>
+    </div>
+
+    <div class="chat-box glass-card" id="chatBox">
+        <div class="chat-header">
+            <h3>Quick Chat</h3>
+            <button class="modal-close" id="closeChat" aria-label="Close chat">
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                <p>Hi there! 👋 How can I help you today?</p>
+            </div>
+        </div>
+        <div class="chat-input">
+            <input type="text" class="form-control" placeholder="Type your message..." id="chatInput">
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header role="banner">
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+            <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+        <nav class="nav-container glass-card" id="mainNav" role="navigation" aria-label="Main navigation">
+            <div class="nav-indicator"></div>
+            <a href="#home" class="port">Portfolio</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#tech-stack" class="nav-link">Stack</a>
+            <!-- <a href="#process" class="nav-link">Process</a> -->
+            <a href="#projects" class="nav-link">Projects</a>
+            <!-- <a href="#opensource" class="nav-link">Open Source</a> -->
+            <a href="#experience" class="nav-link">Journey</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <i class="fas fa-moon" aria-hidden="true"></i>
+            </button>
+            <button class="theme-toggle" id="highContrastToggle" aria-label="Toggle High Contrast"
+                style="margin-left: 10px;">
+                <i class="fas fa-adjust" aria-hidden="true"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Cookie Banner -->
+        <div id="cookieBanner" class="cookie-banner glass-card">
+            <h4><i class="fas fa-cookie-bite"></i> We respect your privacy</h4>
+            <p class="elegant-text" style="font-size: 0.9rem;">
+                We use cookies to ensure you get the best experience on our portfolio. No personal data is sold.
+            </p>
+            <div style="display: flex; gap: 10px;">
+                <button id="acceptCookies" class="hero-btn btn-3d" style="padding: 8px 16px; font-size: 0.8rem;">
+                    Accept
+                </button>
+                <button id="declineCookies" class="hero-btn"
+                    style="padding: 8px 16px; font-size: 0.8rem; background: transparent; border: 1px solid var(--text);">
+                    Close
+                </button>
+            </div>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div id="hero-3d-scene" class="hero-3d-container"></div>
+            <div class="hero-content testimonial-card glass-card">
+                <p class="hero-subtitle fade-in interactive-card testimonial-card glass-card">
+                    Zero excuses – Only execution
+                </p>
+                <h1 class="hero-title-fade-in">
+                    I am <span class="text-gradient dynamic-color typewriter-text" id="typewriter">a Software
+                        Engineer</span>
+                </h1>
+                <p class="hero-description fade-in">
+                    <span class="bouncing-text testimonial-card glass-card interactive-card">
+                        Hello, I'm Kashika Agarwal. <br>An AI Software Engineer & Web Developer
+                        Crafting sleek, responsive, and meaningful digital experiences — turning ideas into reality.
+                    </span>
+                </p>
+
+                <!-- Skills Carousel -->
+                <div class="skills-carousel fade-in">
+                    <div class="skills-track">
+                        <div class=" skill-item"><i class="fab fa-react"></i><span>React.js</span></div>
+                        <div class=" skill-item"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+                        <div class=" skill-item"><i class="fab fa-python"></i><span>Python</span></div>
+                        <div class=" skill-item"><i class="fas fa-database"></i><span>MongoDB</span></div>
+                        <div class=" skill-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+                        <div class=" skill-item"><i class="fas fa-cloud"></i><span>AWS</span></div>
+                        <!-- Duplicate for seamless loop -->
+                        <div class=" skill-item"><i class="fab fa-react"></i><span>React.js</span></div>
+                        <div class=" skill-item"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+                        <div class=" skill-item"><i class="fab fa-python"></i><span>Python</span></div>
+                        <div class=" skill-item"><i class="fas fa-database"></i><span>MongoDB</span></div>
+                        <div class=" skill-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+                        <div class=" skill-item"><i class="fas fa-cloud"></i><span>AWS</span></div>
+                    </div>
+                </div>
+
+                <!-- Profile Image Container -->
+                <div class="profile-container fade-in">
+                    <div class="image-carousel">
+                        <div class="carousel-track active">
+                            <img src="https://www.image2url.com/r2/default/files/1776755407965-ccf3e13a-a488-44f8-ade7-096fde2fed5d.png"
+                                alt="Kashika Agarwal"
+                                class="profile-img morph-shape responsive-img glass-card interactive-card">
+                        </div>
+                        <div class="carousel-track">
+                            <img src="https://www.image2url.com/r2/default/files/1776755610575-546e20e7-69d0-4470-9f56-fc6064dcc56f.jpeg"
+                                alt="Kashika Agarwal - Photo 2"
+                                class="profile-img morph-shape responsive-img glass-card interactive-card"
+                                loading="lazy">
+                        </div>
+                        <div class="carousel-track">
+                            <img src="https://www.image2url.com/r2/default/files/1776324399244-c6500aa2-5fe7-40a7-a91e-5b88e12a1470.png"
+                                alt="Kashika Agarwal - Photo 3"
+                                class="profile-img morph-shape responsive-img glass-card interactive-card"
+                                loading="lazy">
+                        </div>
+                        <div class="carousel-track">
+                            <img src="https://www.image2url.com/r2/default/files/1776755632350-4d481baa-c453-478a-8540-526a42e00cbd.jpeg"
+                                alt="Kashika Agarwal - Photo 4"
+                                class="profile-img morph-shape responsive-img glass-card interactive-card"
+                                loading="lazy">
+                        </div>
+
+                        <!-- <div class="carousel-track">
+                            <img src=""
+                                alt="Kashika Agarwal - Photo 3"
+                                class="profile-img morph-shape responsive-img glass-card interactive-card"
+                                loading="lazy">
+                        </div> -->
+                        <!-- Navigation dots -->
+                        <div class="carousel-dots"></div>
+                    </div>
+                </div>
+
+                <div class="hero-buttons testimonial-card glass-card interactive-card fade-in">
+                    <a href="#projects" class="hero-btn btn-3d">
+                        <span>View My Work <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    <a href="#contact" class="hero-btn btn-3d primary">
+                        <span>Get In Touch <i class="fas fa-envelope"></i></span>
+                    </a>
+                    <!-- <a href="#" class="hero-btn btn-3d"
+                        onclick="alert('Resume download would start here!'); return false;" aria-label="Download Resume"
+                        style="margin-top: 10px;">
+                        <span>Download CV <i class="fas fa-download"></i></span>
+                    </a> -->
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <!-- Breadcrumb Navigation -->
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">About</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    About <span class="text-gradient text-shimmer">Me</span>
+                </h2>
+
+                <!-- Personal Mission Statement -->
+                <div class="glass-card interactive-card p-lg m-md text-center">
+                    <h3 class="text-gradient">My Mission</h3>
+                    <p class="elegant-text">
+                        I build technology that empowers people, solves real-world problems, and makes the digital
+                        world more accessible, intuitive, and beautifully human for everyone.
+                    </p>
+                </div>
+
+                <div class="about-grid stagger-animation">
+                    <!-- Journey & Philosophy -->
+                    <div class="grid-item glass-card grid-item-large interactive-card">
+                        <h3 class="text-gradient">My Journey & Philosophy</h3>
+                        <p class="des elegant-text">
+                            Hi! I'm Kashika Agarwal, a 2nd-year B.Tech student in Computer Science &
+                            Artificial Intelligence at Newton School of Technology (in collaboration with Rishihood
+                            University).<br><br>
+
+                            Born in Alwar(Rajasthan), I’ve
+                            experienced diverse cultures and perspectives — something that profoundly shapes the way I
+                            think, learn, and build. I’m an aspiring software engineer and a passionate coder, driven by
+                            the goal of creating impactful, human-centered tech solutions.<br><br>
+
+                            I completed my schooling at St. Anselms School, Alwar followed by junior college at Delhi Public School, Alwar
+                             and IIT-JEE coaching at Gurukripa Coaching Center.<br><br>
+
+                            Curious by nature and disciplined by choice, I’m always learning, experimenting, and
+                            innovating — guided by my personal mantra: #BuildingWithInnovation 🚀<br>
+
+                        </p>
+                    </div>
+
+                    <!-- Hobbies -->
+                    <div class="grid-item glass-card interactive-card">
+                        <h3 class="text-gradient">Hobbies</h3>
+                        <p class="elegant-text">
+                            I enjoy playing badminton, travelling to new places, and reading books that broaden my
+                            perspective.<br><br>
+
+                            Exploring new things excites me, and I love taking on challenging tasks that push my limits.
+                            Whether it's learning a new skill, experimenting with ideas, or stepping into unfamiliar
+                            environments, I’m always eager to grow through new experiences.<br><br>
+
+                            Programming is one of my favorite pursuits — it allows me to think creatively, build
+                            meaningful projects, and continuously strengthen my problem-solving mindset. I enjoy turning
+                            ideas into reality through code and learning something new with every challenge I take
+                            on.<br><br>
+
+                            Most of the time, you’ll find me traveling — observing people, understanding cultures, and
+                            collecting stories that inspire me. It's during these journeys that I discover fresh
+                            perspectives and new motivations for my work.<br><br>
+
+                            In my free time, I also enjoy engaging in deep conversations, exploring tech innovations,
+                            listening to inspiring podcasts, and keeping myself physically active through sports and
+                            outdoor activities. I believe in balancing curiosity with discipline — a combination that
+                            keeps me grounded yet always moving forward.<br>
+
+                        </p>
+                    </div>
+
+                    <!-- Technical Skills -->
+                    <div class="grid-item glass-card interactive-card">
+                        <h3>Technical Skills</h3>
+                        <div class="skills-visualization">
+                            <div class="skill-category">
+                                <h4>Frontend</h4>
+                                <div class="skill">
+                                    <span>React.js</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="90%" style="width: 0"></div>
+                                    </div>
+                                </div>
+                                <div class="skill">
+                                    <span>JavaScript</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="85%" style="width: 0"></div>
+                                    </div>
+                                </div>
+                                <div class="skill">
+                                    <span>HTML/CSS</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="95%" style="width: 0"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Backend</h4>
+                                <div class="skill">
+                                    <span>Node.js</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="80%" style="width: 0"></div>
+                                    </div>
+                                </div>
+                                <div class="skill">
+                                    <span>Python</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="75%" style="width: 0"></div>
+                                    </div>
+                                </div>
+                                <div class="skill">
+                                    <span>MongoDB</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="70%" style="width: 0"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tech Stack -->
+                    <div class="grid-item glass-card interactive-card">
+                        <h3 class="text-gradient">My Tech Stack</h3>
+                        <p class="elegant-text">
+                            I work with a modern and evolving tech stack that supports building efficient, scalable,
+                            and visually appealing applications. I enjoy exploring new technologies, adapting to
+                            emerging
+                            trends, and continuously improving my development approach to create impactful and
+                            user-focused
+                            digital experiences.
+                        </p>
+                        <div class="skills-tags">
+                            <span class="skill-tag">ReactJS</span>
+                            <span class="skill-tag">Next.js</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">MySql</span>
+                            <span class="skill-tag">Node.js</span>
+                        </div>
+                    </div>
+
+                    <!-- Passionate About Development -->
+                    <div class="grid-item glass-card interactive-card">
+                        <h3 class="text-gradient">Passionate About Development</h3>
+                        <p class="elegant-text">
+                            I am passionate about development and love creating meaningful solutions through code.
+                            Building and improving projects excites me, whether it's designing user-friendly interfaces
+                            or solving complex backend problems. I enjoy learning new technologies, experimenting with
+                            ideas, and turning concepts into impactful digital experiences that make a real difference.
+                        </p>
+                        <div class="skills-tags">
+                            <span class="skill-tag">Full Stack</span>
+                            <span class="skill-tag">Mern Stack</span>
+                        </div>
+                    </div>
+
+                    <!-- Building With My StartUp -->
+                    <!-- <div class="grid-item glass-card interactive-card">
+                        <h3 class="text-gradient">Building With My StartUp</h3>
+                        <p class="elegant-text">
+                            I am building my startup to create innovative and impactful solutions. The journey involves
+                            turning ideas into real products, overcoming challenges, and collaborating with a dedicated
+                            team.<br>
+                            Each day brings opportunities to learn, innovate, and refine our work, as we strive to
+                            develop
+                            purposeful technology, scale the venture, and make a meaningful difference for users and the
+                            industry.
+                        </p>
+                        <div class="skills-tags">
+                            <span class="skill-tag">Skens.inc</span>
+                            <span class="skill-tag">Leaflix.inc</span>
+                        </div>
+                    </div> -->
+
+                    <!-- Let's Build Together -->
+                    <div class="grid-item glass-card interactive-card">
+                        <h3 class="text-gradient">Let's Build Together Something Amazing</h3>
+                        <p class="elegant-text">
+                            Ready to collaborate and bring your ideas to life with cutting-edge technology and
+                            exceptional design.
+                        </p>
+                        <a href="#contact" class="hero-btn btn-3d" style="margin-top: 20px;">Start a Project</a>
+                    </div>
+                </div>
+
+                <!-- Timeline -->
+                <div class="timeline glass-card p-lg m-md">
+                    <h3 class="text-center text-gradient m-md ">My Journey Timeline</h3>
+                    <div class="timeline-item">
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date">2026 - Present</div>
+                            <h4>Newton School of Technology</h4>
+                            <p>B.Tech in Computer Science & Artificial Intelligence</p>
+                        </div>
+                    </div>
+                    <!-- <div class="timeline-item">
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date">2025 - Present</div>
+                            <h4>Startup Founder</h4>
+                            <p>Building innovative solutions with Skens.inc & Leaflix.inc</p>
+                        </div>
+                    </div> -->
+                    <div class="timeline-item">
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date">2024 - 2026</div>
+                            <h4>Web Development Journey</h4>
+                            <p>Mastering full-stack development and modern web technologies</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="routine" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">My Day</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    Daily <span class="text-gradient text-shimmer">Routine & Habits</span>
+                </h2>
+
+                <div class="routine-timeline">
+                    <div class="routine-item glass-card interactive-card">
+                        <div class="routine-time">06:00 AM</div>
+                        <div class="routine-icon"><i class="fas fa-sun"></i></div>
+                        <h3>Morning Ritual</h3>
+                        <p>Meditation, planning the day, and learning new technologies</p>
+                    </div>
+
+                    <div class="routine-item glass-card interactive-card">
+                        <div class="routine-time">08:00 AM</div>
+                        <div class="routine-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Deep Work Session</h3>
+                        <p>Coding, problem-solving, and project development</p>
+                    </div>
+
+                    <div class="routine-item glass-card interactive-card">
+                        <div class="routine-time">12:00 PM</div>
+                        <div class="routine-icon"><i class="fas fa-utensils"></i></div>
+                        <h3>Break & Learning</h3>
+                        <p>Lunch while reading tech articles or watching tutorials</p>
+                    </div>
+
+                    <div class="routine-item glass-card interactive-card">
+                        <div class="routine-time">01:00 PM</div>
+                        <div class="routine-icon"><i class="fas fa-users"></i></div>
+                        <h3>Collaboration Time</h3>
+                        <p>Meetings, code reviews, and team collaboration</p>
+                    </div>
+
+                    <div class="routine-item glass-card interactive-card">
+                        <div class="routine-time">04:00 PM</div>
+                        <div class="routine-icon"><i class="fas fa-dumbbell"></i></div>
+                        <h3>Physical Activity</h3>
+                        <p>Badminton, walking or outdoor activities</p>
+                    </div>
+
+                    <div class="routine-item glass-card interactive-card">
+                        <div class="routine-time">07:00 PM</div>
+                        <div class="routine-icon"><i class="fas fa-lightbulb"></i></div>
+                        <h3>Creative Time</h3>
+                        <p>Side projects, open source contributions, or writing</p>
+                    </div>
+
+                    <div class="routine-item glass-card interactive-card">
+                        <div class="routine-time">10:00 PM</div>
+                        <div class="routine-icon"><i class="fas fa-book"></i></div>
+                        <h3>Wind Down</h3>
+                        <p>Reading, reflection, and planning for tomorrow</p>
+                    </div>
+                </div>
+
+                <div class="habits-section glass-card interactive-card">
+                    <h3 class="text-gradient">Key Habits & Principles</h3>
+                    <div class="habits-grid">
+                        <div class="habit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Continuous Learning</span>
+                        </div>
+                        <div class="habit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Daily Coding Practice</span>
+                        </div>
+                        <div class="habit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Health First</span>
+                        </div>
+                        <div class="habit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Open Source Contribution</span>
+                        </div>
+                        <div class="habit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Document Everything</span>
+                        </div>
+                        <div class="habit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Help Others Grow</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="goals" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Future Goals</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    My <span class="text-gradient text-shimmer">Vision & Goals</span>
+                </h2>
+
+                <div class="goals-timeline">
+                    <div class="goal-period">
+                        <h3 class="text-gradient">Short Term (2026)</h3>
+                        <div class="goals-list">
+                            <!-- <div class="goal-item glass-card interactive-card">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Launch Skens.inc MVP</span>
+                            </div> -->
+                            <div class="goal-item glass-card interactive-card">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Contribute to 5+ open source projects</span>
+                            </div>
+                            <div class="goal-item glass-card interactive-card">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Master AWS Certified Solutions Architect</span>
+                            </div>
+                            <div class="goal-item glass-card interactive-card">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Build AI chatbot with 10K+ users</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="goal-period">
+                        <h3 class="text-gradient">Medium Term (2026-2027)</h3>
+                        <div class="goals-list">
+                            <div class="goal-item glass-card interactive-card">
+                                <i class="fas fa-bullseye"></i>
+                                <span>Scale startup to 100K+ users</span>
+                            </div>
+                            <div class="goal-item glass-card interactive-card">
+                                <i class="fas fa-bullseye"></i>
+                                <span>Speak at international tech conferences</span>
+                            </div>
+                            <div class="goal-item glass-card interactive-card">
+                                <i class="fas fa-bullseye"></i>
+                                <span>Launch AI-powered SaaS product</span>
+                            </div>
+                            <div class="goal-item glass-card interactive-card">
+                                <i class="fas fa-bullseye"></i>
+                                <span>Build developer community of 10K+ members</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="goal-period">
+                        <h3 class="text-gradient">Long Term (2028+)</h3>
+                        <div class="goals-list">
+                            <div class="goal-item glass-card interactive-card">
+                                <i class="fas fa-rocket"></i>
+                                <span>Establish tech education platform</span>
+                            </div>
+                            <div class="goal-item glass-card interactive-card">
+                                <i class="fas fa-rocket"></i>
+                                <span>Invest in early-stage tech startups</span>
+                            </div>
+                            <div class="goal-item glass-card interactive-card">
+                                <i class="fas fa-rocket"></i>
+                                <span>Publish technical book on AI development</span>
+                            </div>
+                            <div class="goal-item glass-card interactive-card">
+                                <i class="fas fa-rocket"></i>
+                                <span>Create foundation for tech education in rural areas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vision-statement glass-card interactive-card text-center">
+                    <h3 class="text-gradient">My Vision</h3>
+                    <p class="elegant-text">
+                        "To democratize technology education and create tools that empower the next generation of
+                        developers
+                        to build solutions that positively impact millions of lives globally."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tech-stack" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Tech Stack</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    My <span class="text-gradient text-shimmer">Technology Stack</span>
+                </h2>
+
+                <div class="tech-stack-categories">
+                    <!-- Frontend -->
+                    <div class="tech-category glass-card interactive-card">
+                        <h3 class="text-gradient"><i class="fas fa-desktop"></i> Frontend</h3>
+                        <div class="tech-icons">
+                            <div class="tech-item" data-tooltip="React">
+                                <i class="fab fa-react fa-2x"></i>
+                                <span>React</span>
+                            </div>
+                            <div class="tech-item" data-tooltip="Next.js">
+                                <i class="fab fa-js-square fa-2x"></i>
+                                <span>Next.js</span>
+                            </div>
+                            <div class="tech-item" data-tooltip="TypeScript">
+                                <i class="fas fa-code fa-2x"></i>
+                                <span>TypeScript</span>
+                            </div>
+                            <div class="tech-item" data-tooltip="Tailwind CSS">
+                                <i class="fab fa-css3-alt fa-2x"></i>
+                                <span>Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="tech-category glass-card interactive-card">
+                        <h3 class="text-gradient"><i class="fas fa-server"></i> Backend</h3>
+                        <div class="tech-icons">
+                            <div class="tech-item" data-tooltip="Node.js">
+                                <i class="fab fa-node-js fa-2x"></i>
+                                <span>Node.js</span>
+                            </div>
+                            <div class="tech-item" data-tooltip="Python">
+                                <i class="fab fa-python fa-2x"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="tech-item" data-tooltip="Express">
+                                <i class="fas fa-bolt fa-2x"></i>
+                                <span>Express</span>
+                            </div>
+                            <div class="tech-item" data-tooltip="FastAPI">
+                                <i class="fas fa-rocket fa-2x"></i>
+                                <span>FastAPI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Database -->
+                    <div class="tech-category glass-card interactive-card">
+                        <h3 class="text-gradient"><i class="fas fa-database"></i> Database</h3>
+                        <div class="tech-icons">
+                            <div class="tech-item" data-tooltip="MongoDB">
+                                <i class="fas fa-leaf fa-2x"></i>
+                                <span>MongoDB</span>
+                            </div>
+                            <!-- <div class="tech-item" data-tooltip="PostgreSQL">
+                                <i class="fas fa-database fa-2x"></i>
+                                <span>PostgreSQL</span>
+                            </div> -->
+                            <!-- <div class="tech-item" data-tooltip="Redis">
+                                <i class="fas fa-memory fa-2x"></i>
+                                <span>Redis</span>
+                            </div> -->
+                            <div class="tech-item" data-tooltip="MySQL">
+                                <i class="fas fa-table fa-2x"></i>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DevOps -->
+                    <div class="tech-category glass-card interactive-card">
+                        <h3 class="text-gradient"><i class="fas fa-cloud"></i> DevOps & Cloud</h3>
+                        <div class="tech-icons">
+                            <div class="tech-item" data-tooltip="AWS">
+                                <i class="fab fa-aws fa-2x"></i>
+                                <span>AWS</span>
+                            </div>
+                            <!-- <div class="tech-item" data-tooltip="Docker">
+                                <i class="fab fa-docker fa-2x"></i>
+                                <span>Docker</span>
+                            </div> -->
+                            <!-- <div class="tech-item" data-tooltip="Kubernetes">
+                                <i class="fas fa-ship fa-2x"></i>
+                                <span>K8s</span>
+                            </div> -->
+                            <div class="tech-item" data-tooltip="GitHub Actions">
+                                <i class="fab fa-github fa-2x"></i>
+                                <span>GitHub CI/CD</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI/ML -->
+                    <div class="tech-category glass-card interactive-card">
+                        <h3 class="text-gradient"><i class="fas fa-brain"></i> AI/ML Tools</h3>
+                        <div class="tech-icons">
+                            <div class="tech-item" data-tooltip="TensorFlow">
+                                <i class="fas fa-robot fa-2x"></i>
+                                <span>TensorFlow</span>
+                            </div>
+                            <div class="tech-item" data-tooltip="PyTorch">
+                                <i class="fas fa-fire fa-2x"></i>
+                                <span>PyTorch</span>
+                            </div>
+                            <div class="tech-item" data-tooltip="OpenAI">
+                                <i class="fas fa-comment-alt fa-2x"></i>
+                                <span>OpenAI API</span>
+                            </div>
+                            <div class="tech-item" data-tooltip="LangChain">
+                                <i class="fas fa-link fa-2x"></i>
+                                <span>LangChain</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <!-- Breadcrumb Navigation -->
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Services</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    My <span class="text-gradient text-shimmer">Services</span>
+                </h2>
+                <div class="services-grid stagger-animation">
+                    <div class="service-card glass-card interactive-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Web Development</h3>
+                        <p class="elegant-text">
+                            Custom websites and web applications built with modern technologies and best practices.
+                        </p>
+                    </div>
+                    <div class="service-card glass-card interactive-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Responsive Design</h3>
+                        <p class="elegant-text">
+                            Creating websites that look and function perfectly on all devices and screen sizes.
+                        </p>
+                    </div>
+                    <div class="service-card glass-card interactive-card">
+                        <i class="fas fa-palette"></i>
+                        <h3>UI/UX Design</h3>
+                        <p class="elegant-text">
+                            User-centered design solutions that enhance usability and create engaging experiences.
+                        </p>
+                    </div>
+                    <div class="service-card glass-card interactive-card">
+                        <i class="fas fa-rocket"></i>
+                        <h3>Performance Optimization</h3>
+                        <p class="elegant-text">
+                            Improving website speed and performance for better user experience and SEO.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="trust-badges">
+                    <div class="trust-badge">
+                        <div class="badge-icon"><i class="fas fa-shield-alt"></i></div>
+                        <span>Secure Development</span>
+                    </div>
+                    <div class="trust-badge">
+                        <div class="badge-icon"><i class="fas fa-bolt"></i></div>
+                        <span>Fast Delivery</span>
+                    </div>
+                    <div class="trust-badge">
+                        <div class="badge-icon"><i class="fas fa-headset"></i></div>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- <section id="process" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">My Process</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    My <span class="text-gradient text-shimmer">Development Process</span>
+                </h2>
+
+                <div class="process-timeline">
+                    <div class="process-step glass-card interactive-card">
+                        <div class="step-number">01</div>
+                        <div class="step-icon"><i class="fas fa-lightbulb"></i></div>
+                        <h3>Discovery & Planning</h3>
+                        <p>Understanding requirements, defining scope, and creating project roadmap</p>
+                        <ul class="step-tools">
+                            <li>Figma</li>
+                            <li>Miro</li>
+                            <li>Notion</li>
+                        </ul>
+                    </div>
+
+                    <div class="process-step glass-card interactive-card">
+                        <div class="step-number">02</div>
+                        <div class="step-icon"><i class="fas fa-pencil-ruler"></i></div>
+                        <h3>Design & Prototyping</h3>
+                        <p>Creating wireframes, UI/UX design, and interactive prototypes</p>
+                        <ul class="step-tools">
+                            <li>Figma</li>
+                            <li>Adobe XD</li>
+                            <li>Sketch</li>
+                        </ul>
+                    </div>
+
+                    <div class="process-step glass-card interactive-card">
+                        <div class="step-number">03</div>
+                        <div class="step-icon"><i class="fas fa-code"></i></div>
+                        <h3>Development</h3>
+                        <p>Agile development with sprints, code reviews, and continuous integration</p>
+                        <ul class="step-tools">
+                            <li>Git</li>
+                            <li>GitHub Actions</li>
+                            <li>Jira</li>
+                        </ul>
+                    </div>
+
+                    <div class="process-step glass-card interactive-card">
+                        <div class="step-number">04</div>
+                        <div class="step-icon"><i class="fas fa-vial"></i></div>
+                        <h3>Testing & QA</h3>
+                        <p>Unit testing, integration testing, and performance optimization</p>
+                        <ul class="step-tools">
+                            <li>Jest</li>
+                            <li>Cypress</li>
+                            <li>Lighthouse</li>
+                        </ul>
+                    </div>
+
+                    <div class="process-step glass-card interactive-card">
+                        <div class="step-number">05</div>
+                        <div class="step-icon"><i class="fas fa-rocket"></i></div>
+                        <h3>Deployment & Maintenance</h3>
+                        <p>CI/CD pipeline, monitoring, and ongoing support</p>
+                        <ul class="step-tools">
+                            <li>AWS</li>
+                            <li>Docker</li>
+                            <li>Vercel</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <!-- Breadcrumb Navigation -->
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Projects</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    A Selection of <span class="text-gradient text-shimmer">Recent Projects</span>
+                </h2>
+
+                <!-- Project Filters -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web Apps</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile</button>
+                    <button class="filter-btn" data-filter="ai">AI/ML</button>
+                    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                </div>
+
+                <!-- Portfolio Carousel -->
+                <div class="portfolio-carousel glass-card">
+                    <div class="swiper">
+                        <div class="swiper-wrapper">
+                            <!-- Slide 1 -->
+                            <div class="swiper-slide">
+                                <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    srcset="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                                            https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w,
+                                            https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80 1200w"
+                                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                                    alt="E-commerce Platform" class="responsive-img">
+                                <div class="slide-content">
+                                    <h3 class="slide-title">E-commerce Platform</h3>
+                                    <p class="slide-desc">Full-featured online store with modern technologies</p>
+                                    <a href="#" class="cta-button">View Project</a>
+                                </div>
+                            </div>
+                            <!-- Slide 2 -->
+                            <div class="swiper-slide">
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    srcset="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                                            https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w,
+                                            https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80 1200w"
+                                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                                    alt="Task Management App" class="responsive-img">
+                                <div class="slide-content">
+                                    <h3 class="slide-title">Task Management App</h3>
+                                    <p class="slide-desc">Productivity application for team collaboration</p>
+                                    <a href="#" class="cta-button">View Project</a>
+                                </div>
+                            </div>
+                            <!-- Slide 3 -->
+                            <div class="swiper-slide">
+                                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    srcset="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                                            https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w,
+                                            https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80 1200w"
+                                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                                    alt="Social Media Dashboard" class="responsive-img">
+                                <div class="slide-content">
+                                    <h3 class="slide-title">Social Media Dashboard</h3>
+                                    <p class="slide-desc">Analytics dashboard with interactive data visualization</p>
+                                    <a href="#" class="cta-button">View Project</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Swiper Controls -->
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper-button-prev" role="button" tabindex="0" aria-label="Previous slide"></div>
+                        <div class="swiper-button-next" role="button" tabindex="0" aria-label="Next slide"></div>
+                    </div>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid stagger-animation">
+                    <!-- Project 1 -->
+                    <article class="project-card glass-card interactive-card" data-category="web fullstack">
+                        <div class="image-hover-zoom">
+                            <img class="project-img responsive-img" loading="lazy"
+                                src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                alt="E-commerce Platform">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">E-commerce Platform</h3>
+                            <p class="project-desc elegant-text">
+                                A full-featured online store with product catalog, shopping cart, and secure payment
+                                processing.
+                                Built with modern technologies for optimal performance.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="hero-btn btn-3d">Live</a>
+                                <a href="#" class="hero-btn btn-3d">GitHub</a>
+                                <button class="hero-btn btn-3d primary case-study-btn" data-project="ecommerce">
+                                    Case Study
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Project 2 -->
+                    <article class="project-card glass-card" data-category="web">
+                        <div class="image-hover-zoom">
+                            <img class="project-img responsive-img" loading="lazy"
+                                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                alt="Task Management App">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Task Management App</h3>
+                            <p class="project-desc elegant-text">
+                                A productivity application for managing tasks, projects, and team collaboration with
+                                real-time updates and intuitive interface.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">ReactJS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="hero-btn btn-3d">Live</a>
+                                <a href="#" class="hero-btn btn-3d">GitHub</a>
+                                <button class="hero-btn btn-3d primary case-study-btn" data-project="taskapp">
+                                    Case Study
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Project 3 -->
+                    <article class="project-card glass-card interactive-card" data-category="ai fullstack">
+                        <div class="image-hover-zoom">
+                            <img class="project-img responsive-img" loading="lazy"
+                                src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                alt="Social Media Dashboard">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Social Media Dashboard</h3>
+                            <p class="project-desc elegant-text">
+                                Analytics dashboard for tracking social media performance across multiple platforms
+                                with interactive data visualization.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Express.js</span>
+                                <span class="tech-tag">Next.js</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="hero-btn btn-3d">Live</a>
+                                <a href="#" class="hero-btn btn-3d">GitHub</a>
+                                <button class="hero-btn btn-3d primary case-study-btn" data-project="dashboard">
+                                    Case Study
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Case Study Modal -->
+                <div class="case-study-modal" id="caseStudyModal">
+                    <div class="modal-content glass-card">
+                        <button class="modal-close" id="closeModal" aria-label="Close modal">
+                            <i class="fas fa-times"></i>
+                        </button>
+                        <div id="caseStudyContent">
+                            <!-- Case study content will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- <section id="stats" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <h2 class="section-title">My <span class="text-gradient text-shimmer">Impact</span></h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="50">250+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="100">50+</div>
+                        <div class="stat-label">Happy Clients</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="15">150+</div>
+                        <div class="stat-label">Technologies</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="5000">1000+</div>
+                        <div class="stat-label">Code Commits</div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <section id="open-source" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Open Source</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    Open Source <span class="text-gradient text-shimmer">Contributions</span>
+                </h2>
+
+                <div class="opensource-grid">
+                    <div class="opensource-card glass-card interactive-card">
+                        <div class="repo-header">
+                            <i class="fab fa-github"></i>
+                            <h3>React-ai-components</h3>
+                            <span class="repo-stars"><i class="fas fa-star"></i> 245</span>
+                        </div>
+                        <p class="repo-description">
+                            A collection of reusable React components for AI-powered applications.
+                        </p>
+                        <div class="repo-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">Tailwind</span>
+                        </div>
+                        <div class="repo-stats">
+                            <span><i class="fas fa-code-branch"></i> 45 PRs</span>
+                            <span><i class="fas fa-bug"></i> 12 issues</span>
+                            <span><i class="fas fa-download"></i> 5K+ downloads</span>
+                        </div>
+                        <a href="#" class="hero-btn btn-3d">View on GitHub</a>
+                    </div>
+
+                    <div class="opensource-card glass-card interactive-card">
+                        <div class="repo-header">
+                            <i class="fab fa-github"></i>
+                            <h3>Ai-chat-widget</h3>
+                            <span class="repo-stars"><i class="fas fa-star"></i> 189</span>
+                        </div>
+                        <p class="repo-description">
+                            Plug-and-play AI chat widget for websites with multiple LLM provider support.
+                        </p>
+                        <div class="repo-tech">
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">OpenAI</span>
+                            <span class="tech-badge">WebSockets</span>
+                        </div>
+                        <div class="repo-stats">
+                            <span><i class="fas fa-code-branch"></i> 32 PRs</span>
+                            <span><i class="fas fa-bug"></i> 8 issues</span>
+                            <span><i class="fas fa-download"></i> 3K+ downloads</span>
+                        </div>
+                        <a href="#" class="hero-btn btn-3d">View on GitHub</a>
+                    </div>
+
+                    <div class="opensource-card glass-card interactive-card">
+                        <div class="repo-header">
+                            <i class="fab fa-github"></i>
+                            <h3>Portfolio-template</h3>
+                            <span class="repo-stars"><i class="fas fa-star"></i> 156</span>
+                        </div>
+                        <p class="repo-description">
+                            Modern portfolio template with AI integration, animations, and responsive design.
+                        </p>
+                        <div class="repo-tech">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">JavaScript</span>
+                        </div>
+                        <div class="repo-stats">
+                            <span><i class="fas fa-code-branch"></i> 28 PRs</span>
+                            <span><i class="fas fa-bug"></i> 5 issues</span>
+                            <span><i class="fas fa-download"></i> 2K+ downloads</span>
+                        </div>
+                        <a href="#" class="hero-btn btn-3d">View on GitHub</a>
+                    </div>
+                </div>
+
+                <div class="github-stats-large glass-card interactive-card">
+                    <h3>Overall GitHub Contributions</h3>
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <div class="stat-number" data-count="1500">100+</div>
+                            <div class="stat-label">Total Contributions</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number" data-count="45">20+</div>
+                            <div class="stat-label">Repositories</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number" data-count="125">200+</div>
+                            <div class="stat-label">Pull Requests</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number" data-count="89">500+</div>
+                            <div class="stat-label">Issues Resolved</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="speaking" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Speaking</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    Talks & <span class="text-gradient text-shimmer">Workshops</span>
+                </h2>
+
+                <div class="talks-grid stagger-animation">
+                    <div class="talk-card glass-card interactive-card">
+                        <div class="talk-date">Nov 2024</div>
+                        <h3>Building Scalable AI Applications</h3>
+                        <p class="talk-event">AI Summit India 2024</p>
+                        <p class="elegant-text">
+                            Discussed architectural patterns for scalable AI applications and real-time inference.
+                        </p>
+                        <div class="talk-links">
+                            <a href="#" class="talk-link"><i class="fas fa-video"></i> Watch Recording</a>
+                            <a href="#" class="talk-link"><i class="fas fa-file-pdf"></i> Slides</a>
+                        </div>
+                    </div>
+
+                    <div class="talk-card glass-card interactive-card">
+                        <div class="talk-date">Aug 2024</div>
+                        <h3>Modern Web Development with AI</h3>
+                        <p class="talk-event">Google Developer Groups</p>
+                        <p class="elegant-text">
+                            Hands-on workshop on integrating AI capabilities into web applications.
+                        </p>
+                        <div class="talk-links">
+                            <a href="#" class="talk-link"><i class="fas fa-video"></i> Watch Recording</a>
+                            <a href="#" class="talk-link"><i class="fas fa-github"></i> Code</a>
+                        </div>
+                    </div>
+
+                    <div class="talk-card glass-card interactive-card">
+                        <div class="talk-date">May 2024</div>
+                        <h3>Startup Tech Stack Best Practices</h3>
+                        <p class="talk-event">Startup Grind Conference</p>
+                        <p class="elegant-text">
+                            Shared insights on choosing the right tech stack for early-stage startups.
+                        </p>
+                        <div class="talk-links">
+                            <a href="#" class="talk-link"><i class="fas fa-video"></i> Watch Recording</a>
+                            <a href="#" class="talk-link"><i class="fas fa-file-pdf"></i> Slides</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cta-section text-center">
+                    <h3>Interested in having me speak at your event?</h3>
+                    <a href="#contact" class="hero-btn btn-3d primary">
+                        <span>Invite to Speak <i class="fas fa-microphone"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="publications" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Publications</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    My <span class="text-gradient text-shimmer">Publications</span>
+                </h2>
+
+                <div class="publications-list">
+                    <article class="publication-card glass-card interactive-card">
+                        <div class="publication-meta">
+                            <span class="publication-type">Technical Article</span>
+                            <span class="publication-date">March 2024</span>
+                        </div>
+                        <h3>Building Real-time AI Applications with WebSockets</h3>
+                        <p class="publication-source">Published on Dev.to</p>
+                        <p class="elegant-text">
+                            A comprehensive guide to building scalable real-time AI applications using WebSockets and
+                            Node.js.
+                        </p>
+                        <div class="publication-stats">
+                            <span><i class="fas fa-eye"></i> 15K views</span>
+                            <span><i class="fas fa-heart"></i> 450 likes</span>
+                            <span><i class="fas fa-comment"></i> 78 comments</span>
+                        </div>
+                        <a href="#" class="hero-btn btn-3d">Read Article</a>
+                    </article>
+
+                    <article class="publication-card glass-card interactive-card">
+                        <div class="publication-meta">
+                            <span class="publication-type">Research Paper</span>
+                            <span class="publication-date">January 2024</span>
+                        </div>
+                        <h3>Optimizing Neural Networks for Edge Devices</h3>
+                        <p class="publication-source">IEEE Conference on AI Systems</p>
+                        <p class="elegant-text">
+                            Presented novel techniques for deploying deep learning models on resource-constrained edge
+                            devices.
+                        </p>
+                        <div class="publication-stats">
+                            <span><i class="fas fa-download"></i> 320 downloads</span>
+                            <span><i class="fas fa-quote-right"></i> 12 citations</span>
+                        </div>
+                        <a href="#" class="hero-btn btn-3d">Read Paper</a>
+                    </article>
+
+                    <article class="publication-card glass-card interactive-card">
+                        <div class="publication-meta">
+                            <span class="publication-type">Tutorial Series</span>
+                            <span class="publication-date">Ongoing</span>
+                        </div>
+                        <h3>Full Stack AI Development Course</h3>
+                        <p class="publication-source">YouTube Series</p>
+                        <p class="elegant-text">
+                            10-part video series teaching how to build and deploy full-stack AI applications.
+                        </p>
+                        <div class="publication-stats">
+                            <span><i class="fab fa-youtube"></i> 25K subscribers</span>
+                            <span><i class="fas fa-play-circle"></i> 150K views</span>
+                        </div>
+                        <a href="#" class="hero-btn btn-3d">Watch Series</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Blog</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    Latest <span class="text-gradient text-shimmer">Insights</span>
+                </h2>
+                <div class="blog-grid stagger-animation">
+                    <div class="blog-card glass-card interactive-card">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="AI in Web Development" class="blog-image responsive-img" loading="lazy">
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i>March 15, 2024</span>
+                                <span><i class="far fa-clock"></i>5 min read</span>
+                            </div>
+                            <h3>The Future of AI in Web Development</h3>
+                            <p class="elegant-text">
+                                Exploring how artificial intelligence is revolutionizing the way we build and interact
+                                with web applications.
+                            </p>
+                            <a href="#" class="cta-button">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-card glass-card interactive-card">
+                        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="React Performance" class="blog-image responsive-img" loading="lazy">
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i>February 28, 2024</span>
+                                <span><i class="far fa-clock"></i>7 min read</span>
+                            </div>
+                            <h3>Optimizing React Performance</h3>
+                            <p class="elegant-text">
+                                Advanced techniques and best practices for making your React applications faster and
+                                more efficient.
+                            </p>
+                            <a href="#" class="cta-button">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-card glass-card interactive-card">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Startup Journey" class="blog-image responsive-img" loading="lazy">
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i>February 10, 2024</span>
+                                <span><i class="far fa-clock"></i>10 min read</span>
+                            </div>
+                            <h3>My Startup Journey: Lessons Learned</h3>
+                            <p class="elegant-text">
+                                Sharing the challenges, successes, and valuable insights from building technology
+                                startups from scratch.
+                            </p>
+                            <a href="#" class="cta-button">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <!-- <section id="testimonials" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Testimonials</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    Client <span class="text-gradient text-shimmer">Testimonials</span>
+                </h2>
+                <div class="testimonials">
+                    <div class="testimonial-slider">
+                        <div class="testimonial-card glass-card interactive-card">
+                            <div class="testimonial-text elegant-text">
+                                Kashika  delivered an exceptional website that exceeded our expectations. His attention
+                                to detail and technical expertise made the entire process smooth and efficient.
+                            </div>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                    alt="Client" class="author-avatar responsive-img" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Arpita Patil</h4>
+                                    <p>CTO, TechSolutions Inc.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card glass-card interactive-card">
+                            <div class="testimonial-text elegant-text">
+                                Working with Kashika  was a game-changer for our business. He transformed our outdated
+                                website into a modern, responsive platform that has significantly improved our user
+                                engagement.
+                            </div>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                    alt="Client" class="author-avatar responsive-img" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Rahul Diwedi</h4>
+                                    <p>Marketing Director, Innovate Co.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card glass-card interactive-card">
+                            <div class="testimonial-text elegant-text">
+                                Kashika 's ability to understand our vision and translate it into a functional, beautiful
+                                website was impressive. His communication throughout the project was excellent.
+                            </div>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                    alt="Client" class="author-avatar responsive-img" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Siddhi Miglani</h4>
+                                    <p>Founder, Creative Studio</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Experience Section -->
+        <section id="experience" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Experience</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    My <span class="text-gradient text-shimmer">Work Experience</span>
+                </h2>
+                <!-- <div class="experience-grid stagger-animation">
+                    <div class="experience-card glass-card interactive-card">
+                        <h3>Senior Frontend Developer</h3>
+                        <p class="company">Skens.Inc</p>
+                        <p class="duration">2025 - Present</p>
+                        <p class="elegant-text">
+                            Lead frontend development for multiple client projects, mentor junior developers, and
+                            implement responsive web applications using React and TypeScript. Improved application
+                            performance by 40% through optimization techniques.
+                        </p>
+
+                    </div> -->
+                    <!-- <div class="experience-card glass-card interactive-card">
+                        <h3>Full Stack Developer</h3>
+                        <p class="company">Digital Innovations LLC</p>
+                        <p class="duration">4 months</p>
+                        <p class="elegant-text">
+                            Developed and maintained web applications using Vue.js, Node.js, and MongoDB. Collaborated
+                            with design teams to implement pixel-perfect UI components and improved development
+                            workflows.
+                        </p>
+                    </div> -->
+                    <div class="experience-card glass-card interactive-card">
+                        <h3>Frontend Web Developer</h3>
+                        <p class="company">Corizo</p>
+                        <p class="duration">2024 - 2025</p>
+                        <p class="elegant-text">
+                            Built custom websites for small to medium businesses using HTML, CSS, JavaScript.
+                        </p>
+                    </div>
+                    <div class="experience-card glass-card interactive-card">
+                        <h3>Brand Ambassador</h3>
+                        <p class="company">IMUN </p>
+                        <p class="duration">2024</p>
+                        <p class="elegant-text">
+                            Served as a Brand Ambassador, promoting the brand through marketing, networking, and community engagement.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- GitHub Contribution Graph Placeholder -->
+                <!-- <div class="glass-card interactive-card p-lg m-md text-center">
+                    <h3 class="text-gradient">GitHub Activity</h3>
+                    <div class="location-map">
+                        <div class="map-overlay">
+                            <img src="https://ghchart.rshah.org/skens-git-code" alt="GitHub Contribution Graph"
+                                class="responsive-img" loading="lazy" style="width: 100%; min-height: 100px;">
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+        </section>
+
+
+        <!-- Certificates Section -->
+        <!-- <section id="certificates" class="section-transition"> -->
+        <!-- <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Certificates</span>
+                </div> -->
+
+        <!-- <h2 class="section-title nav-link modern-heading">My <span
+                        class="text-gradient text-shimmer">Certifications</span></h2>
+
+                <div class="portfolio-carousel glass-card" style="padding: 2rem;">
+                    <div class="swiper certificates-swiper">
+                        <div class="swiper-wrapper"> -->
+        <!-- Certificate 1 -->
+        <!-- <div class="swiper-slide">
+                                <div class="glass-card interactive-card certificate-card"
+                                    style="padding: 15px; text-align: center; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                                    <div
+                                        style="height: 150px; background: rgba(255,255,255,0.05); border-radius: 10px; margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+                                        <i class="fas fa-certificate fa-3x text-gradient"></i>
+                                    </div>
+                                    <h3 class="text-gradient" style="font-size: 1.2rem; margin-bottom: 0.5rem;">Full
+                                        Stack Dev</h3>
+                                    <p class="elegant-text">Udemy - 2024</p>
+                                </div> -->
+        <!-- </div> -->
+        <!-- Certificate 2 -->
+        <!-- <div class="swiper-slide">
+                                <div class="glass-card interactive-card certificate-card"
+                                    style="padding: 15px; text-align: center; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                                    <div
+                                        style="height: 150px; background: rgba(255,255,255,0.05); border-radius: 10px; margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+                                        <i class="fab fa-react fa-3x text-gradient"></i>
+                                    </div>
+                                    <h3 class="text-gradient" style="font-size: 1.2rem; margin-bottom: 0.5rem;">React
+                                        Specialist</h3>
+                                    <p class="elegant-text">Coursera - 2023</p>
+                                </div>
+                            </div> -->
+        <!-- Certificate 3 -->
+        <!-- <div class="swiper-slide">
+                                <div class="glass-card interactive-card certificate-card"
+                                    style="padding: 15px; text-align: center; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                                    <div
+                                        style="height: 150px; background: rgba(255,255,255,0.05); border-radius: 10px; margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+                                        <i class="fas fa-cloud fa-3x text-gradient"></i>
+                                    </div>
+                                    <h3 class="text-gradient" style="font-size: 1.2rem; margin-bottom: 0.5rem;">AWS
+                                        Cloud</h3>
+                                    <p class="elegant-text">AWS - 2023</p>
+                                </div>
+                            </div> -->
+        <!-- Certificate 4 -->
+        <!-- <div class="swiper-slide">
+                                <div class="glass-card interactive-card certificate-card"
+                                    style="padding: 15px; text-align: center; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                                    <div
+                                        style="height: 150px; background: rgba(255,255,255,0.05); border-radius: 10px; margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+                                        <i class="fas fa-database fa-3x text-gradient"></i>
+                                    </div>
+                                    <h3 class="text-gradient" style="font-size: 1.2rem; margin-bottom: 0.5rem;">MongoDB
+                                        Atlas</h3>
+                                    <p class="elegant-text">MongoDB - 2023</p>
+                                </div>
+                            </div> -->
+        <!-- </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </div>
+
+        </section> -->
+
+        <!-- Tools Section -->
+        <!-- <section id="tools" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Tools</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    My <span class="text-gradient text-shimmer">Tools</span>
+                </h2>
+                <div class="services-grid stagger-animation">
+                    <a href="https://skens-git-code.github.io/2-Calculator/" target="_blank" rel="noopener noreferrer"
+                        class="service-link">
+                        <div class="service-card glass-card interactive-card">
+                            <i class="fa-solid fa-square-root-variable"></i>
+                            <h3>Mathens.io</h3>
+                            <p class="elegant-text">
+                                Powerful personal calculator — fast, intelligent, and precise math companion for
+                                everyone.
+                            </p>
+                        </div>
+                    </a>
+                    <div class="services-grid stagger-animation">
+                    <a href="https://skens-git-code.github.io/3-PW-Generator/" target="_blank" rel="noopener noreferrer"
+                        class="service-link">
+                        <div class="service-card glass-card interactive-card">
+                            <i class="fa-solid fas fa-mobile-alt"></i>
+                            <h3>CryptEns.io</h3>
+                            <p class="elegant-text">
+                                Powerful personal calculator — fast, intelligent, and precise math companion for
+                                everyone.
+                            </p>
+                        </div>
+                        <div class="services-grid stagger-animation">
+                    <a href="https://skens-git-code.github.io/4-RPS-Game/" target="_blank" rel="noopener noreferrer"
+                        class="service-link">
+                        <div class="service-card glass-card interactive-card">
+                            <i class="fa-solid fa-square-root-variable"></i>
+                            <h3>Battlens.io</h3>
+                            <p class="elegant-text">
+                                Powerful personal calculator — fast, intelligent, and precise math companion for
+                                everyone.
+                            </p>
+                        </div>
+                        <div class="services-grid stagger-animation">
+                    <a href="https://skens-git-code.github.io/5-To-Do-App/" target="_blank" rel="noopener noreferrer"
+                        class="service-link">
+                        <div class="service-card glass-card interactive-card">
+                            <i class="fa-solid fa-square-root-variable"></i>
+                            <h3>Achievens</h3>
+                            <p class="elegant-text">
+                                Powerful personal calculator — fast, intelligent, and precise math companion for
+                                everyone.
+                            </p>
+                        </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- tools -->
+
+        <!-- <section id="tools" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Tools</span>
+                </div>
+
+                <h2 class="section-title nav-link modern-heading">
+                    My <span class="text-gradient text-shimmer">Tools</span>
+                </h2>
+
+                <div class="services-grid stagger-animation">
+
+                    <a href="https://skens-git-code.github.io/2-Calculator/" target="_blank" rel="noopener noreferrer"
+                        class="service-link">
+                        <div class="service-card glass-card interactive-card">
+                            <i class="fa-solid fa-calculator"></i>
+                            <h3>Mathens.io</h3>
+                            <p class="elegant-text">
+                                Powerful personal calculator — fast, intelligent, and precise math companion for
+                                everyone.
+                            </p>
+                        </div>
+                    </a>
+
+                    <a href="https://skens-git-code.github.io/3-PW-Generator/" target="_blank" rel="noopener noreferrer"
+                        class="service-link">
+                        <div class="service-card glass-card interactive-card">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <h3>CryptEns.io</h3>
+                            <p class="elegant-text">
+                                Secure password generator — create robust, uncrackable keys to protect your digital
+                                identity.
+                            </p>
+                        </div>
+                    </a>
+
+                    <a href="https://skens-git-code.github.io/4-RPS-Game/" target="_blank" rel="noopener noreferrer"
+                        class="service-link">
+                        <div class="service-card glass-card interactive-card">
+                            <i class="fa-solid fa-gamepad"></i>
+                            <h3>Battlens.io</h3>
+                            <p class="elegant-text">
+                                Classic Rock Paper Scissors — test your luck and strategy in this interactive battle
+                                against the computer.
+                            </p>
+                        </div>
+                    </a>
+
+                    <a href="https://skens-git-code.github.io/5-To-Do-App/" target="_blank" rel="noopener noreferrer"
+                        class="service-link">
+                        <div class="service-card glass-card interactive-card">
+                            <i class="fa-solid fa-clipboard-check"></i>
+                            <h3>Achievens.io</h3>
+                            <p class="elegant-text">
+                                Minimalist task manager — streamline your daily goals and boost productivity with an
+                                intuitive list.
+                            </p>
+                        </div>
+                    </a>
+
+                </div>
+            </div> -->
+        </section>
+
+        <!-- Playground Section -->
+        <section id="playground" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Playground</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    Code <span class="text-gradient text-shimmer">Playground</span>
+                </h2>
+                <div class="playground">
+                    <h3 class="text-center text-gradient">Interactive Code Examples</h3>
+                    <p class="text-center elegant-text">
+                        Experiment with some of my code snippets and see them in action
+                    </p>
+                    <div class="code-editor">
+                        <div class="editor-header">
+                            <div class="editor-dot red"></div>
+                            <div class="editor-dot yellow"></div>
+                            <div class="editor-dot green"></div>
+                            <span>example.js</span>
+                        </div>
+                        <div class="editor-content">
+                            <pre><code>// Interactive component example
+
+function InteractiveButton({ children, onClick }) {
+    const [isHovered, setIsHovered] = useState(false);
+
+    return (
+        &lt;button 
+            className={`btn ${isHovered ? 'btn-hover' : ''}`}
+            onMouseEnter={() => setIsHovered(true)}
+            onMouseLeave={() => setIsHovered(false)}
+            onClick={onClick}
+        &gt;
+            {children}
+        &lt;/button&gt;
+    );
+}
+
+// Usage
+&lt;InteractiveButton onClick={() => alert('Hello!')}&gt;
+    Click Me!
+&lt;/InteractiveButton&gt;</code></pre>
+                        </div>
+                    </div>
+                    <div class="text-center m-md">
+                        <button class="cta-button">
+                            <i class="fab fa-github"></i>View More on GitHub
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="collaborate" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Collaborate</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    Let's <span class="text-gradient text-shimmer">Build Together</span>
+                </h2>
+
+                <div class="collaboration-options">
+                    <div class="collab-option glass-card interactive-card">
+                        <div class="collab-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Freelance Projects</h3>
+                        <p class="elegant-text">
+                            Need a custom website, web app, or AI solution? Let's discuss your project requirements.
+                        </p>
+                        <ul class="collab-features">
+                            <li>Fixed or hourly pricing</li>
+                            <li>Regular progress updates</li>
+                            <li>Post-launch support</li>
+                        </ul>
+                        <a href="#contact" class="hero-btn btn-3d">Start a Project</a>
+                    </div>
+
+                    <div class="collab-option glass-card interactive-card">
+                        <div class="collab-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Technical Consulting</h3>
+                        <p class="elegant-text">
+                            Need guidance on tech stack, architecture, or development strategy for your startup?
+                        </p>
+                        <ul class="collab-features">
+                            <li>Architecture reviews</li>
+                            <li>Tech stack selection</li>
+                            <li>Team mentoring</li>
+                        </ul>
+                        <a href="#contact" class="hero-btn btn-3d">Book Consultation</a>
+                    </div>
+
+                    <div class="collab-option glass-card interactive-card">
+                        <div class="collab-icon">
+                            <i class="fas fa-code-branch"></i>
+                        </div>
+                        <h3>Open Source</h3>
+                        <p class="elegant-text">
+                            Interested in collaborating on open source projects or need help with your OS project?
+                        </p>
+                        <ul class="collab-features">
+                            <li>Code contributions</li>
+                            <li>Project maintenance</li>
+                            <li>Community building</li>
+                        </ul>
+                        <a href="https://github.com/jindal29" class="hero-btn btn-3d" target="_blank"
+                            rel="noopener noreferrer">View
+                            GitHub</a>
+                    </div>
+
+                    <div class="collab-option glass-card interactive-card">
+                        <div class="collab-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Mentorship</h3>
+                        <p class="elegant-text">
+                            Looking for guidance on web development, AI, or starting your tech career?
+                        </p>
+                        <ul class="collab-features">
+                            <li>Career guidance</li>
+                            <li>Code reviews</li>
+                            <li>Mock interviews</li>
+                        </ul>
+                        <a href="#contact" class="hero-btn btn-3d">Get Mentored</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-transition">
+            <div class="container testimonial-card glass-card">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="text-gradient">Contact</span>
+                </div>
+                <h2 class="section-title nav-link modern-heading">
+                    Get In <span class="text-gradient text-shimmer">Touch</span>
+                </h2>
+                <div class="contact-container">
+                    <div class="contact-info stagger-animation">
+                        <div class="contact-item glass-card interactive-card">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>My Gmail</h3>
+                                <p><a href="mailto:Kashika mathapati4@gmail.com">kashika.jindal29@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item glass-card interactive-card">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>My Contact Number</h3>
+                                <p><a href="tel:98233608651">+91 82336 08651</a></p>
+                            </div>
+                        </div>
+                        <!-- Combined Location+Map Container -->
+                        <div class="contact-item glass-card interactive-card location-container">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Location</h3>
+                                <p>
+                                    <a class="text-shimmer" href="https://maps.app.goo.gl/H1S8FnoX6z1DmMWKA"
+                                        target="_blank" rel="noopener noreferrer">
+                                        Newton School Of Technology, Delhi
+                                    </a>
+                                </p>
+                            </div>
+                            <!-- Embedded Google Map -->
+                            <!-- <div class="location-map glass-card">
+                                <div class="embed-map-responsive">
+                                    <div class="embed-map-container">
+                                        <iframe class="embed-map-frame" frameborder="0" scrolling="no" marginheight="0"
+                                            marginwidth="0"
+                                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537353153169!3d-37.8173234420211!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d4c2b98808d%3A0x29cc72715890860!2sMelbourne%20VIC%2C%20Australia!5e0!3m2!1sen!2sus!4v1645678912345!5m2!1sen!2sus">
+                                        </iframe>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> -->
+                            <!-- <div class="location-map glass-card"> -->
+                            <!-- <div class="embed-map-responsive">
+        <div class="embed-map-container">
+            <iframe
+                class="embed-map-frame"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537353153169!3d-37.8173234420211!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d4c2b98808d%3A0x29cc72715890860!2sMelbourne%20VIC%2C%20Australia!5e0!3m2!1sen!2sus!4v1645678912345!5m2!1sen!2sus"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div> -->
+
+                            <div class="contact-item glass-card interactive-card">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h3>I'm Always Available To Help You With Anything.</h3>
+                                    <p class="glass-card">Here To Help Anytime : 24 × 7, Monday To Sunday!</p>
+                                    <div class="note">Feel Free To Reach Out.💬</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contact Form -->
+                        <!-- <div class="contact-form-container glass-card interactive-card stagger-animation">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" class="form-input" placeholder="Your Name" required
+                                    minlength="2" autocomplete="name" aria-label="Your Name">
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" class="form-input" placeholder="Your Email" required
+                                    pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" autocomplete="email"
+                                    aria-label="Your Email">
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" class="form-input" placeholder="Your Message" required rows="5"
+                                    aria-label="Your Message"></textarea>
+                            </div>
+                            <button type="submit" class="hero-btn btn-3d primary">
+                                <span>Send Message <i class="fas fa-paper-plane"></i></span>
+                            </button>
+                        </form>
+                    </div> -->
+                    </div>
+                </div>
+        </section>
+    </main>
+
+    <!-- Command Palette -->
+    <div id="commandPalette" class="command-palette-overlay">
+        <div class="command-palette">
+            <div class="cmd-input-wrapper">
+                <i class="fas fa-search"></i>
+                <input type="text" class="cmd-input" placeholder="Type a command or search..." autofocus>
+                <div class="cmd-shortcut">ESC</div>
+            </div>
+            <div class="cmd-results">
+                <!-- Results injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+
+
+
+
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container testimonial-card glass-card">
+            <div class="footer-content">
+                <div class="footer-about interactive-card testimonial-card glass-card bouncing-text">
+                    <div class="footer-logo">
+                        <i class="fas fa-code text-gradient text-shimmer"></i> Kashika Agarwal
+                    </div>
+                    <p class="elegant-text">Software Engineer & Web Developer creating digital experiences that make a
+                        difference. Passionate about building innovative solutions with modern technologies.</p>
+                    <div class="social-icons">
+                        <a href="https://github.com/jindal29" class="social-icon" aria-label="GitHub"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/kashika-agarwal-232226325/" class="social-icon"
+                            aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/jindal._.529/" class="social-icon" aria-label="Instagram"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links testimonial-card glass-card interactive-card">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links testimonial-card glass-card interactive-card">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">Responsive Design</a></li>
+                        <li><a href="#services">UI/UX Design</a></li>
+                        <li><a href="#services">Performance Optimization</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter Section -->
+                <!-- <div class="footer-links testimonial-card glass-card interactive-card newsletter-section-footer">
+                    <h3>Newsletter</h3>
+                    <p class="elegant-text" style="font-size: 0.9em; margin-bottom: 1rem;">Subscribe for latest updates
+                        and tech insights.</p>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Enter your email" required
+                            aria-label="Email for newsletter">
+                        <button type="submit" class="hero-btn" style="padding: 0.5rem 1rem; font-size: 0.9em;"
+                            aria-label="Subscribe">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div> -->
+
+                <!-- Additional Footer Info -->
+                <div class="trust-badges">
+                    <div class="trust-badge">
+                        <i class="fas fa-certificate text-gradient"></i>
+                        <span>Quality Assured</span>
+                    </div>
+                    <div class="trust-badge">
+                        <i class="fas fa-rocket text-gradient"></i>
+                        <span>Fast Delivery</span>
+                    </div>
+                    <div class="trust-badge">
+                        <i class="fas fa-shield-alt text-gradient"></i>
+                        <span>Secure & Reliable</span>
+                    </div>
+                </div>
+
+                <div class="copyright testimonial-card glass-card interactive-card">
+                    <p>
+                        🌟 Grateful For Your Time ! Dream Big , Shine Bright ✨, And Make The Magic Happen. 🌟 <br>
+                        &copy; All Rights Reserved By Kashika Agarwal.
+                    </p>
+                </div>
+            </div>
+    </footer>
+
+    Voice Control Widget
+    <!-- <div id="voiceWidget" class="voice-widget-btn">
+        <i class="fas fa-microphone"></i>
+        <div class="pulse-ring"></div>
+    </div> -->
+
+    <!-- Voice Overlay -->
+    <!-- <div id="voiceOverlay" class="voice-overlay"> -->
+        <!-- <div class="voice-content">
+            <div class="voice-animation">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <p id="voiceStatus">Listening...</p>
+            <p class="voice-commands">Try saying: "Go to Projects", "Open Chat", "Switch Theme"</p>
+        </div>
+    </div> -->
+
+    <!-- Project Details Modal -->
+    <!-- <div id="projectModal" class="project-modal glass-card">
+        <div class="modal-content glass-card">
+            <span class="close-modal" id="closeProjectModal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="modalProjectImage" src="" alt="Project Preview" class="modal-image">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalProjectTitle" class="text-gradient">Project Title</h2>
+                    <p id="modalProjectDesc" class="elegant-text">Project description goes here...</p>
+                    <div class="modal-tabs">
+                        <button class="tab-btn active">Overview</button>
+                        <button class="tab-btn">Tech Stack</button>
+                        <button class="tab-btn">Challenges</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> -->
+
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
